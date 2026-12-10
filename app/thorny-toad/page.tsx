@@ -409,7 +409,7 @@ export default function Page() {
         <a className="logo" href="/">
           FRUITY <b>PUPPY</b>
         </a>
-        <p>Fresh biological skincare from Big Island, Hawaiʻi.</p>
+        <p>Fresh biological skincare from Big Island, Hawaiʻi. Ships from our Scottsdale lab</p>
         <div>
           <a href="/our-team">Team</a>
           <a href="/our-dream">Dream</a>
