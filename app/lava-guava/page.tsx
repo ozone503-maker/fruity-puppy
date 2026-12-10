@@ -314,7 +314,7 @@ export default function LavaGuava() {
         <a className="logo" href="/">
           FRUITY <b>PUPPY</b>
         </a>
-        <p>Made by hand on Big Island, Hawaiʻi.</p>
+        <p>Made by hand in Scottsdale, Arizona.</p>
         <div>
           <a href="/our-team">Team</a>
           <a href="/our-cream">Cream</a>
