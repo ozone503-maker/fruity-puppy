@@ -156,7 +156,7 @@ export default function Page() {
           </h2>
           <div className="buttonRow heroButtons">
             <a className="button pink heroBuy" href={shop}>
-              {`Buy Now — ${PRICE.original}`}
+              {`Buy Now, ${PRICE.original}`}
             </a>
             <a className="button heroSample" href="#cream-story">
               Read the cream story
@@ -213,7 +213,7 @@ export default function Page() {
         <a className="logo" href="/">
           FRUITY <b>PUPPY</b>
         </a>
-        <p>Made by hand in Scottsdale, Arizona.</p>
+        <p>Fruit grown and concentrated on Big Island, Hawaiʻi. Jarred fresh to order in Scottsdale, Arizona.</p>
         <div>
           <a href="/our-team">Team</a>
           <a href="/our-dream">Dream</a>

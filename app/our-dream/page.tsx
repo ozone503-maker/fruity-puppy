@@ -172,7 +172,7 @@ export default function Page() {
         <a className="logo" href="/">
           FRUITY <b>PUPPY</b>
         </a>
-        <p>Made by hand in Scottsdale, Arizona.</p>
+        <p>Fruit grown and concentrated on Big Island, Hawaiʻi. Jarred fresh to order in Scottsdale, Arizona.</p>
         <div>
           <a href="/our-team">Team</a>
           <a href="/our-dream">Dream</a>
