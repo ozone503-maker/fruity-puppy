@@ -6,7 +6,13 @@ export function middleware(request: NextRequest) {
   // Pass the visitor's IP (for per-IP rate limiting; the store stores only a salted hash) with a shared key.
   let response: NextResponse;
   const key = process.env.FP_PROXY_KEY;
-  if (key && request.method === "POST" && request.nextUrl.pathname === "/store/api/subscribe") {
+  // The same IP forwarding covers checkout (POST /store/api/checkout) and direct-buy links (GET /store/buy/<sku>),
+  // so the store's per-IP rate limits count real visitors, not the shared proxy IP.
+  const path = request.nextUrl.pathname;
+  const forwardIp =
+    (request.method === "POST" && (path === "/store/api/subscribe" || path === "/store/api/checkout")) ||
+    (request.method === "GET" && path.startsWith("/store/buy/"));
+  if (key && forwardIp) {
     const headers = new Headers(request.headers);
     const ip = (request.headers.get("x-forwarded-for") || request.headers.get("x-real-ip") || "").split(",")[0].trim();
     headers.set("x-fp-client-ip", ip);
