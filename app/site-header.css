@@ -9,3 +9,4 @@
 body>main>header#top,body>main>header:not(.siteHeader),body>div>main>header#top{display:none!important}
 @media(max-width:980px){.siteDesktopNav{display:none}.siteMobileMenu{display:block}.siteMobileMenu>summary{display:flex}.siteHeader{padding:13px 5vw}.siteHeaderLogo{font-size:20px}}
 .mobileShopMenu>div a.mobileShopAll{color:#e0517d;font-weight:900;font-size:14px;border-top:0}
+@media(max-width:1240px){.siteDesktopNav{gap:14px;font-size:13px}}

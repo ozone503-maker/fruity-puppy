@@ -48,6 +48,7 @@ export default function SiteHeader(){
       <a href={BLOG_HREF}>Blog</a>
       <a href={ASK_IPO_HREF}>Ask Ipo</a>
       <a href={outletMall} target="_blank" rel="noopener noreferrer">Outlet Mall ↗</a>
+      <a href={shop}>STORE</a>
       <a className="siteShopLink" href={shop}>Shop</a>
     </nav>
 
@@ -56,11 +57,12 @@ export default function SiteHeader(){
       <div className="siteMobilePanel">
         <a className="mobileBuyNow" href={buyNow}>BUY NOW <span>→</span></a>
         <a className="mobileSimpleLink" href="/">HOME <span>→</span></a>
+        <a className="mobileSimpleLink" href={shop}>STORE <span>→</span></a>
 
         <details className="mobileShopMenu">
           <summary>SHOP <span>+</span></summary>
           <div>
-            <a className="mobileShopAll" href={shop}>Shop all: jars + merch →</a>
+            <a className="mobileShopAll" href={shop}>STORE →</a>
             <a href="/">Original</a>
             <a href="/fpx">FPX</a>
             <a href="/lava-guava">Lava-Guava</a>
