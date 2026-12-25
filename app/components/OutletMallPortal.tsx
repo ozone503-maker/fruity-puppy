@@ -1,4 +1,4 @@
-const outletMall = "https://outlet-mall.vercel.app/";
+const outletMall = "https://outletmall.space/";
 
 export default function OutletMallPortal() {
   return (

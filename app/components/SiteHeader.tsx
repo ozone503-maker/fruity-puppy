@@ -4,7 +4,7 @@ import SocialLinks from "./SocialLinks";
 const shop = "/store";
 const buyNow = "/store/buy/FP-2OZ";
 const sample = "/store/buy/FP-SAMPLE";
-const outletMall = "https://outlet-mall.vercel.app/";
+const outletMall = "https://outletmall.space/";
 
 export default function SiteHeader(){
   return <header className="siteHeader" aria-label="Primary navigation">
@@ -60,6 +60,7 @@ export default function SiteHeader(){
         <details className="mobileShopMenu">
           <summary>SHOP <span>+</span></summary>
           <div>
+            <a className="mobileShopAll" href={shop}>Shop all: jars + merch →</a>
             <a href="/">Original</a>
             <a href="/fpx">FPX</a>
             <a href="/lava-guava">Lava-Guava</a>
